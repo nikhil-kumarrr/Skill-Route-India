@@ -283,8 +283,3 @@ This project is licensed under the [MIT License](LICENSE) — see the [LICENSE](
 
 <div align="center">
 
-**Made with ❤️ for India's tech talent ecosystem**
-
-*SkillRoute India — Helping engineers navigate the GCC & product tech landscape with AI-powered, graph-driven career intelligence.*
-
-</div>
