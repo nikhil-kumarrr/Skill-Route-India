@@ -269,7 +269,7 @@ skill-route-india/
 | [TypeScript](https://www.typescriptlang.org/) | Type-safe frontend |
 | [Tailwind CSS](https://tailwindcss.com/) | Utility-first styling |
 | [Google Gemini API](https://ai.google.dev/) | Generative AI coaching (v1beta REST) |
-| [httpx](https://www.python-httpx.org/) | Async HTTP client for Gemini REST |
+| [httpx](https://www.python-httpx.org/) | Async HTTP client for Gemini REST | 
 | [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) | UI typography |
 | [Pydantic v2](https://docs.pydantic.dev/) | Data validation & settings |
 
